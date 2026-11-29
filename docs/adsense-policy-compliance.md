@@ -80,7 +80,7 @@ Policy sources reviewed (August 2026 versions of the pages):
 | California opt-out | Compliant | Privacy policy has a “Do Not Sell or Share My Personal Information” mechanism, and every footer links to it. |
 | User-generated content | Not applicable | The site has no comments, forums, profiles or public submissions. Testimonials are curated quotes, not open UGC. |
 | Cookies on Google domains | Compliant | The site never sets, intercepts or deletes cookies on Google domains. |
-| Identifying users | Compliant | No PII is passed to Google ad systems. The contact form goes to Formspree, not to ad targeting. No data disaggregation. |
+| Identifying users | Compliant | No PII is passed to Google ad systems. The contact form goes to Web3Forms, not to ad targeting. No data disaggregation. |
 | Device and location data | Compliant | No precise location collection by the site. The Google Maps embed is disclosed. |
 | COPPA / child-directed treatment | Compliant | Professional, general-audience content; privacy policy states it is not directed to children under 13/16 and that no child-directed treatment is requested. |
 

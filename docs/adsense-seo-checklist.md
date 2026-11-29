@@ -37,7 +37,7 @@ to the site, and lists the console settings that must match the code.
 
 | Page | URL | Purpose |
 | --- | --- | --- |
-| Privacy policy | `/privacy-policy.html` | Cookies, AdSense/DoubleClick disclosure, GoatCounter, Formspree, Google Fonts/Maps, GDPR/UK/LGPD/CCPA/India DPDP rights, retention, opt-outs |
+| Privacy policy | `/privacy-policy.html` | Cookies, AdSense/DoubleClick disclosure, GoatCounter, Web3Forms/hCaptcha, Google Fonts/Maps, GDPR/UK/LGPD/CCPA/India DPDP rights, retention, opt-outs |
 | Terms of use | `/terms.html` | Content ownership, permitted use, advertising and affiliate disclosure, testimonials, liability |
 | About | `/about.html` | Author identity, experience, expertise, credentials, contact paths (E-E-A-T) |
 | Contact | `/contact.html` | Direct channels, contact form, response expectations, FAQ |

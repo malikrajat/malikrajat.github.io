@@ -23,10 +23,16 @@ ads.txt                        Authorised digital sellers (Google AdSense)
 manifest.webmanifest           Installable web app metadata
 docs/adsense-seo-checklist.md  What was implemented + manual AdSense/Search Console steps
 docs/adsense-policy-compliance.md Policy-by-policy matrix and console settings
+docs/contact-form-web3forms.md How the contact form delivers mail (Web3Forms + hCaptcha)
 assets/css/pages.css           Article, policy, contact and cookie-banner styles
+assets/css/contact-form.css    hCaptcha widget, status line and honeypot styles
 assets/js/consent-defaults.js  Google Consent Mode v2 defaults (load before GTM/AdSense)
 assets/js/consent.js           Cookie banner and consent updates
 assets/js/pages.js             Subpage navigation, TOC and footer year
+assets/js/contact/config.js    The one place the form's endpoint/key/captcha are configured
+assets/js/contact/*.js         Transport, field mapping, hCaptcha widget, submit flow
+tests/                         node:test unit tests for the transport and field mapping
+tools/audit.mjs                Syntax, config, transport, CSP and local-reference checks
 ```
 
 ## Local preview
@@ -36,7 +42,30 @@ python -m http.server 8000
 # then open http://localhost:8000/
 ```
 
-The site has no build step. Everything is static and can be served from any directory.
+The site has no build step and no bundler. Everything is static and can be served from any
+directory. `package.json` exists only for the contact form's tests and checks; it is not part of
+serving the site.
+
+## Contact form
+
+Both forms (the contact page and the home page's contact section) deliver through **Web3Forms**
+with an explicit **hCaptcha** widget. There is no second transport.
+
+- Configure the endpoint, access key and captcha site key in exactly one place:
+  `assets/js/contact/config.js`. The repository cannot tell you which inbox the key belongs to —
+  that is in the Web3Forms dashboard.
+- The transport uses `fetch` + `FormData` with no `Content-Type` header and only accepts
+  `success === true`. See [docs/contact-form-web3forms.md](docs/contact-form-web3forms.md).
+- `contact.html` ships a `<meta http-equiv="Content-Security-Policy">` that allows the hCaptcha and
+  Web3Forms hosts (GitHub Pages cannot send headers). Keep it in sync if a new origin is added.
+- Visitors without JavaScript get a `mailto:` form action and a direct email link.
+
+```powershell
+npm test          # transport + field-mapping unit tests
+npm run lint      # every JavaScript file parses
+npm run audit     # config, transport, CSP and local-reference checks
+npm run format    # prettier over the contact modules, tests and tools
+```
 
 ## Content and advertising
 

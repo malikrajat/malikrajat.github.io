@@ -1,0 +1,17 @@
+{
+  "name": "malikrajat-github-io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "rajatmalik.dev — hand-written static site with no build step. This manifest exists only for the contact-form tests and static checks.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "lint": "node tools/audit.mjs --syntax",
+    "audit": "node tools/audit.mjs",
+    "format": "prettier --write \"assets/js/contact/**/*.js\" \"tests/**/*.mjs\" \"tools/**/*.mjs\" \"assets/css/contact-form.css\" \"package.json\"",
+    "format:check": "prettier --check \"assets/js/contact/**/*.js\" \"tests/**/*.mjs\" \"tools/**/*.mjs\" \"assets/css/contact-form.css\" \"package.json\""
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

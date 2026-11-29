@@ -228,6 +228,7 @@
   <link href="assets/css/modern.css?v=20261119" rel="stylesheet">
   <link href="assets/css/site-extras.css?v=5" rel="stylesheet">
   <link href="assets/css/pages.css?v=4" rel="stylesheet">
+  <link href="assets/css/contact-form.css?v=1" rel="stylesheet">
 
 
 </head>
@@ -2681,28 +2682,28 @@
           </div>
 
           <div class="col-lg-7">
-            <form action="https://formspree.io/f/mpwzqzge" class="php-email-form" data-reveal="up"
-              method="post">
+            <form action="mailto:contact@rajatmalik.dev?subject=Contact%20from%20rajatmalik.dev"
+              class="php-email-form" data-contact-form data-reveal="up" enctype="text/plain" method="post">
               <div class="row gy-4">
 
                 <div class="col-md-6">
                   <label class="pb-2" for="name-field">Your Name</label>
-                  <input class="form-control" id="name-field" name="name" required type="text">
+                  <input class="form-control" id="name-field" maxlength="80" name="name" required type="text">
                 </div>
 
                 <div class="col-md-6">
                   <label class="pb-2" for="email-field">Your Email</label>
-                  <input class="form-control" id="email-field" name="email" required type="email">
+                  <input class="form-control" id="email-field" maxlength="120" name="email" required type="email">
                 </div>
 
                 <div class="col-md-12">
                   <label class="pb-2" for="subject-field">Subject</label>
-                  <input class="form-control" id="subject-field" name="subject" required type="text">
+                  <input class="form-control" id="subject-field" maxlength="120" name="subject" required type="text">
                 </div>
 
                 <div class="col-md-12">
                   <label class="pb-2" for="enquiry-type">I am contacting you about</label>
-                  <select class="form-control" id="enquiry-type" name="enquiry_type" required>
+                  <select class="form-control" id="enquiry-type" name="topic" required>
                     <option value="" selected disabled>Select an option</option>
                     <option value="full-time">A full-time role at your company</option>
                     <option value="lead-role">A senior / lead frontend position</option>
@@ -2731,13 +2732,22 @@
                       <button type="button" class="toolbar-btn" data-command="formatBlock" data-value="pre"
                         title="Code Block"><i class="bi bi-code-square"></i></button>
                     </div>
-                    <div class="editor-content" id="editor-content" contenteditable="true"
+                    <div class="editor-content" data-message-editor id="editor-content" contenteditable="true"
                       placeholder="Write your message here..."></div>
-                    <input type="hidden" id="message-field" name="message" required>
+                    <input id="message-field" name="message" type="hidden">
                   </div>
                 </div>
+                <div aria-hidden="true" class="contact-honeypot">
+                  <label for="company-field">Company</label>
+                  <input autocomplete="off" id="company-field" name="company" tabindex="-1" type="text">
+                </div>
+                <div class="col-md-12">
+                  <div class="h-captcha" data-hcaptcha></div>
+                  <p class="h-captcha-note" data-hcaptcha-note hidden></p>
+                </div>
                 <div class="col-md-12 text-center">
-                  <button type="submit">Send Message</button>
+                  <button data-contact-submit type="submit">Send Message</button>
+                  <p class="contact-form-status" data-contact-status role="status" aria-live="polite"></p>
                 </div>
 
               </div>
@@ -2922,18 +2932,16 @@
   <script src="assets/js/site.js?v=2"></script>
   <script src="assets/js/main.js?v=20261119"></script>
   <script src="assets/js/consent.js"></script>
+  <script type="module" src="assets/js/contact/contact-form.js"></script>
 
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       const editor = document.getElementById('editor-content');
-      const hiddenInput = document.getElementById('message-field');
       const toolbar = document.querySelector('.editor-toolbar');
 
       if (toolbar && editor) {
-        // Update hidden input when form is submitted
-        editor.closest('form').addEventListener('submit', function () {
-          hiddenInput.value = editor.innerHTML;
-        });
+        // The contact form module copies the editor text into #message-field
+        // when the form is submitted, so no handler is registered here.
 
         // Handle toolbar buttons
         toolbar.addEventListener('click', function (e) {

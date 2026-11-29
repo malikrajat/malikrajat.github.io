@@ -4,6 +4,24 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <!--
+    The page has no host-level CSP (GitHub Pages cannot send headers), so the
+    policy ships as a meta tag. It keeps the existing Google Tag Manager,
+    Google Fonts and site assets working and adds the hosts the contact form
+    needs: hCaptcha (script/frame/connect/img) and Web3Forms (connect).
+  -->
+  <meta content="default-src 'self';
+    script-src 'self' 'unsafe-inline' 'unsafe-eval' https://js.hcaptcha.com https://*.hcaptcha.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.googlesyndication.com https://*.doubleclick.net;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' data: https://fonts.gstatic.com;
+    img-src 'self' data: https://*.hcaptcha.com https://*.hcaptcha.net https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com;
+    connect-src 'self' https://api.web3forms.com https://hcaptcha.com https://*.hcaptcha.com https://*.hcaptcha.net https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://*.google.com;
+    frame-src https://hcaptcha.com https://*.hcaptcha.com https://*.hcaptcha.net https://www.googletagmanager.com https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net;
+    worker-src 'self' blob:;
+    object-src 'none';
+    base-uri 'self';
+    form-action 'self' mailto:"
+    http-equiv="Content-Security-Policy">
   <title>Contact Rajat Malik — senior frontend roles, consulting and speaking</title>
   <meta name="description"
     content="Contact Rajat Malik about senior or lead frontend roles, architecture and performance work, speaking, or corrections. Email, LinkedIn, GitHub and a direct contact form.">
@@ -60,6 +78,7 @@
   <link href="/assets/css/modern.css?v=20261117" rel="stylesheet">
   <link href="/assets/css/site-extras.css?v=5" rel="stylesheet">
   <link href="/assets/css/pages.css?v=4" rel="stylesheet">
+  <link href="/assets/css/contact-form.css?v=1" rel="stylesheet">
 
   <script type="application/ld+json">
     {
@@ -203,24 +222,26 @@
 
           <div class="contact-panel">
             <h2>Send a message</h2>
-            <form action="https://formspree.io/f/mpwzqzge" method="post">
+            <form action="mailto:contact@rajatmalik.dev?subject=Contact%20from%20rajatmalik.dev"
+              data-contact-form enctype="text/plain" method="post">
               <div class="row gy-3">
                 <div class="col-md-6">
                   <label for="contact-name">Your name</label>
-                  <input autocomplete="name" class="form-control" id="contact-name" name="name" required type="text">
+                  <input autocomplete="name" class="form-control" id="contact-name" maxlength="80" name="name"
+                    required type="text">
                 </div>
                 <div class="col-md-6">
                   <label for="contact-email">Your email</label>
-                  <input autocomplete="email" class="form-control" id="contact-email" name="email" required
-                    type="email">
+                  <input autocomplete="email" class="form-control" id="contact-email" maxlength="120" name="email"
+                    required type="email">
                 </div>
                 <div class="col-12">
                   <label for="contact-subject">Subject</label>
-                  <input class="form-control" id="contact-subject" name="subject" required type="text">
+                  <input class="form-control" id="contact-subject" maxlength="120" name="subject" required type="text">
                 </div>
                 <div class="col-12">
                   <label for="contact-topic">This is about</label>
-                  <select class="form-control" id="contact-topic" name="enquiry_type" required>
+                  <select class="form-control" id="contact-topic" name="topic" required>
                     <option disabled selected value="">Select an option</option>
                     <option value="full-time">A full-time role at your company</option>
                     <option value="lead-role">A senior / lead frontend position</option>
@@ -232,17 +253,30 @@
                 </div>
                 <div class="col-12">
                   <label for="contact-message">Message</label>
-                  <textarea class="form-control" id="contact-message" name="message" required
+                  <textarea class="form-control" id="contact-message" maxlength="5000" name="message" required
                     placeholder="A short brief is perfect."></textarea>
                 </div>
+                <div aria-hidden="true" class="contact-honeypot">
+                  <label for="contact-company">Company</label>
+                  <input autocomplete="off" id="contact-company" name="company" tabindex="-1" type="text">
+                </div>
                 <div class="col-12">
-                  <button type="submit">Send message</button>
-                  <p class="form-note">Your name, email and message are sent to Formspree and delivered to me by
-                    email. They are used only to reply to this enquiry. See the
+                  <div class="h-captcha" data-hcaptcha></div>
+                  <p class="h-captcha-note" data-hcaptcha-note hidden></p>
+                </div>
+                <div class="col-12">
+                  <button data-contact-submit type="submit">Send message</button>
+                  <p class="contact-form-status" data-contact-status role="status" aria-live="polite"></p>
+                  <p class="form-note">Your name, email and message are sent to Web3Forms and delivered to me by
+                    email; the spam check runs on hCaptcha. They are used only to reply to this enquiry. See the
                     <a href="/privacy-policy.html">privacy policy</a>.</p>
                 </div>
               </div>
             </form>
+            <noscript>
+              <p class="form-note">JavaScript is off, so the button above opens your mail app instead. You can also
+                email <a href="mailto:contact@rajatmalik.dev">contact@rajatmalik.dev</a> directly.</p>
+            </noscript>
           </div>
         </div>
 
@@ -299,6 +333,7 @@
 
   <script src="/assets/js/pages.js"></script>
   <script src="/assets/js/consent.js"></script>
+  <script type="module" src="/assets/js/contact/contact-form.js"></script>
 </body>
 
 </html>
