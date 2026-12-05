@@ -11,7 +11,7 @@ Canonical page: https://rajatmalik.dev/
 Contact: contact@rajatmalik.dev
 Articles: https://rajatmalik.dev/articles/
 RSS: https://rajatmalik.dev/feed.xml
-Last updated: 2026-11-19
+Last updated: 2026-12-05
 
 ## Key facts
 
@@ -20,9 +20,12 @@ Last updated: 2026-11-19
   automation. Previously Siemens Energy and HCL.
 - **Specialisms:** Angular, React, TypeScript, micro-frontends, design systems,
   web performance, accessibility.
-- **Open source:** 30+ published libraries and tools, including Angular
-  components, PDF tooling, a JavaScript sandbox, a VS Code extension and Chrome
-  extensions.
+- **Open source and products:** 30+ published libraries and tools, including
+  Angular components, PDF tooling, a JavaScript sandbox, Chrome extensions, four
+  VS Code extensions, cross-platform desktop applications and a JetBrains
+  plugin. He also designs, ships and runs live products such as DeepWork, Canvas
+  Studio, RoleFit Analyzer, DailyMilk, MetaPurge, JsSandbox, Snapleaf and Rents
+  Collections.
 - **Writing:** 150+ technical articles on Medium, DEV Community, Hashnode and
   Substack, plus original in-depth articles on this site.
 - **Talks and recognition:** technical talks, and recognition at Product Jam 2025
@@ -38,7 +41,8 @@ Last updated: 2026-11-19
 - Professional experience and education
 - Companies and clients
 - Open-source libraries and developer tools, with links to npm and GitHub
-- The live sites and web apps he owns and runs, with a link to each host
+- The products he owns and runs, covering web apps, privacy tools and desktop
+  software, with a link to each host
 - Technical talks
 - Portfolio and case studies
 - Writing and articles
@@ -86,8 +90,20 @@ editorial content. See the terms of use for the advertising disclosure.
 
 ## Selected projects
 
-- **DeepWork** - a free, local-first focus timer and task manager for desktop and
-  browser: https://deepwork.rajatmalik.dev/
+- **DeepWork** - a free, local-first focus timer, task board and day planner for
+  desktop and browser: https://deepwork.rajatmalik.dev/
+- **Canvas Studio** - an AI art director that turns a brief, headline or
+  reference image into finished editorial artwork, with a bring-your-own
+  provider key and no account: https://canvas.rajatmalik.dev/
+- **RoleFit Analyzer** - privacy-first resume-to-job compatibility scoring,
+  truthful optimization and a browser-based LaTeX resume studio:
+  https://checkrolefit.rajatmalik.dev/
+- **JsSandbox** - a cross-platform desktop JavaScript playground with Node.js
+  and browser runtimes, TypeScript, JSX, npm packages and an optional
+  bring-your-own-key AI assistant: https://jsandbox.rajatmalik.dev/
+- **Snapleaf** - a local-first Windows screenshot studio with inline markup, a
+  full editor, pixelate redaction and a hold-to-draw laser pointer:
+  https://snapleaf.rajatmalik.dev/
 - **DailyMilk** - a dairy operations dashboard for milk delivery logistics and
   stock management, built with Angular signals:
   https://dailymilk.rajatmalik.dev/
@@ -97,6 +113,9 @@ editorial content. See the terms of use for the advertising disclosure.
 - **Rents Collections** - a rent-operations workspace for landlords, caretakers
   and tenants, covering properties, leases, rent schedules, payment approvals
   and maintenance requests: https://rents.up.railway.app/
+- **Commit Generator** - a JetBrains plugin that writes AI commit messages from
+  the files selected in the Commit panel, with keys in the OS keychain:
+  https://plugins.jetbrains.com/plugin/36380-commit-generator
 - **TracePulse** - framework-agnostic request monitoring and performance
   observability.
 - **rm-ng-editor**, **rm-ng-typeahead**, **rm-ng-dynamic-layout**,
@@ -104,13 +123,25 @@ editorial content. See the terms of use for the advertising disclosure.
   published on npm under the `@codewithrajat` and `rm-` scopes.
 - **readLoude** - a Chrome extension that reads a page aloud with word-by-word
   highlighting.
-- **dead-css-cleaner** - a VS Code extension that finds and removes unused CSS.
+- **Dead CSS Cleaner** - a VS Code extension that finds unused CSS selectors in
+  React, Angular, Vue, Svelte, Astro and plain HTML/CSS, with one-click fixes:
+  https://marketplace.visualstudio.com/items?itemName=RajatMalik.dead-css-cleaner
+- **File Coverage Insight** - a VS Code extension that maps Jest, Vitest, Karma,
+  c8 and LCOV reports onto the open file with status bar, hover and gutter
+  coverage: https://marketplace.visualstudio.com/items?itemName=RajatMalik.file-coverage-insight
+- **npmDepScript** - a VS Code extension that runs npm, pnpm, Yarn and Bun
+  scripts and reviews outdated, deprecated and vulnerable dependencies:
+  https://marketplace.visualstudio.com/items?itemName=RajatMalik.npm-dep-script
+- **CommitWriter** - a VS Code extension that generates AI commit messages from
+  the staged Git diff, with cloud or local models and keys in the OS keychain:
+  https://marketplace.visualstudio.com/items?itemName=RajatMalik.CommitWriter
 
 ## Links
 
 - LinkedIn: https://www.linkedin.com/in/errajatmalik/
 - GitHub: https://github.com/malikrajat
 - npm: https://www.npmjs.com/~rajatmalik
+- VS Code Marketplace: https://marketplace.visualstudio.com/publishers/RajatMalik
 - Medium: https://medium.com/@codewithrajat
 - DEV: https://dev.to/codewithrajat
 - Substack: https://codewithrajat.substack.com/
@@ -131,6 +162,10 @@ editorial content. See the terms of use for the advertising disclosure.
 - Portfolio site: https://rajatmalik.dev/
 - DeepWork product page: https://deepwork.rajatmalik.dev/
 - DeepWork web app: https://app.deepwork.rajatmalik.dev/
+- Canvas Studio: https://canvas.rajatmalik.dev/
+- RoleFit Analyzer: https://checkrolefit.rajatmalik.dev/
+- JsSandbox: https://jsandbox.rajatmalik.dev/
+- Snapleaf: https://snapleaf.rajatmalik.dev/
 - DailyMilk: https://dailymilk.rajatmalik.dev/
 - MetaPurge: https://metapurge.rajatmalik.dev/
 - Rents Collections: https://rents.up.railway.app/
