@@ -132,9 +132,9 @@
         {
           "@type": "ItemList",
           "@id": "https://rajatmalik.dev/#sites",
-          "name": "Sites owned and run by Rajat Malik",
-          "description": "The live websites and web apps designed, built, deployed and maintained by Rajat Malik.",
-          "numberOfItems": 6,
+          "name": "Products owned and run by Rajat Malik",
+          "description": "The live websites, web apps and desktop products designed, built, deployed and maintained by Rajat Malik.",
+          "numberOfItems": 10,
           "itemListElement": [
             {
               "@type": "ListItem",
@@ -184,6 +184,46 @@
             {
               "@type": "ListItem",
               "position": 6,
+              "item": {
+                "@type": "WebSite",
+                "name": "Canvas Studio",
+                "url": "https://canvas.rajatmalik.dev/",
+                "author": { "@id": "https://rajatmalik.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "WebSite",
+                "name": "RoleFit Analyzer",
+                "url": "https://checkrolefit.rajatmalik.dev/",
+                "author": { "@id": "https://rajatmalik.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "WebSite",
+                "name": "JsSandbox",
+                "url": "https://jsandbox.rajatmalik.dev/",
+                "author": { "@id": "https://rajatmalik.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "WebSite",
+                "name": "Snapleaf",
+                "url": "https://snapleaf.rajatmalik.dev/",
+                "author": { "@id": "https://rajatmalik.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
               "item": {
                 "@type": "WebSite",
                 "name": "Rents Collections",
@@ -280,7 +320,7 @@
         <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
         <li><a href="#stats"><i class="bi bi-graph-up navicon"></i> Stats</a></li>
         <li><a href="#library"><i class="bi bi-book navicon"></i> Libraries &amp; Tools </a></li>
-        <li><a href="#sites"><i class="bi bi-globe2 navicon"></i> Live sites</a></li>
+        <li><a href="#sites"><i class="bi bi-globe2 navicon"></i> Products</a></li>
         <li><a href="#talks"><i class="bi bi-mic-fill navicon"></i> Talks</a></li>
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
         <li><a href="#services"><i class="bi bi-newspaper navicon"></i> Writing </a></li>
@@ -395,7 +435,8 @@
         <h2>About</h2>
         <strong>
           Senior Lead Software Engineer at Siemens | Frontend Architect &amp; Engineering Lead | Angular, React &amp;
-          Micro-Frontends | Creator of 30+ Open-Source Libraries &amp; Tools
+          Micro-Frontends | Creator of 30+ Open-Source Libraries &amp; Tools | Builder of 10 Live Web &amp; Desktop
+          Products
         </strong>
         <p>
           I am a frontend architect and lead engineer with 15+ years of building large-scale web products for
@@ -540,6 +581,18 @@
               <span class="purecounter" data-purecounter-duration="1" data-purecounter-end="6"
                 data-purecounter-start="0"></span>
               <p><strong>Open Source </strong> <span> Contribution </span></p>
+            </div>
+          </div>
+          <!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item">
+              <a href="#sites">
+                <i class="bi bi-box-seam"></i>
+                <span class="purecounter" data-purecounter-duration="1" data-purecounter-end="10"
+                  data-purecounter-start="0"></span>
+                <p><strong>Live Products</strong> <span>Built &amp; run</span></p>
+              </a>
             </div>
           </div>
           <!-- End Stats Item -->
@@ -864,7 +917,8 @@
             <div class="resume-item pb-0">
               <h4>Rajat Malik</h4>
               <p><em>Senior Lead Software Engineer at Siemens | Frontend Architect &amp; Engineering Lead | Angular,
-                  React &amp; Micro-Frontends | Creator of 30+ Open-Source Libraries, Extensions &amp; Tools
+                  React &amp; Micro-Frontends | Creator of 30+ Open-Source Libraries, Extensions &amp; Tools | Builder
+                  of 10 Live Web &amp; Desktop Products
                   <br /><br />
                   Frontend architect and lead engineer with 15+ years building large-scale web products for enterprise,
                   energy, telecom and fintech teams &mdash; the last 6+ years at Siemens, following earlier roles at
@@ -1108,10 +1162,10 @@
       <div class="container section-title" data-reveal="up">
         <h2>Libraries &amp; Tools</h2>
         <p>
-          Alongside client work I design, build and publish my own developer tooling — thirty-three open-source projects
-          shipped so far, spanning eighteen npm packages, three Chrome extensions, two VS Code extensions and two
-          cross-platform desktop applications, covering UI components, PDF and export engines, device detection,
-          notifications, layout rendering, dev tooling and personal branding.
+          Alongside client work I design, build and publish my own developer tooling — more than thirty open-source
+          projects shipped so far, spanning eighteen npm packages, three Chrome extensions, four VS Code extensions,
+          three desktop applications and a JetBrains plugin, covering UI components, PDF and export engines, device
+          detection, notifications, layout rendering, dependency health, commit automation and personal branding.
           Every release is engineered with the same standards I apply to production products: zero or minimal
           dependencies, tree-shakable and SSR-safe APIs, full TypeScript typings, accessibility and performance
           budgets, and semantic, well-tested release pipelines.
@@ -1130,6 +1184,7 @@
             <li data-filter=".filter-chrome">Chrome Extension</li>
             <li data-filter=".filter-vscode">VS Code Extension</li>
             <li data-filter=".filter-desktop">Desktop Apps</li>
+            <li data-filter=".filter-ide">JetBrains Plugin</li>
             <li data-filter=".filter-library">NPM Libraries</li>
           </ul>
           <!-- End Portfolio Filters -->
@@ -1507,16 +1562,19 @@
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-vscode">
               <div class="portfolio-content h-100">
-                <img alt="Dead CSS Cleaner" class="img-fluid" src="assets/img/lib/dead-css-cleaner.jpg">
+                <img alt="Dead CSS Cleaner" class="img-fluid" src="assets/img/lib/dead-css-cleaner.png">
                 <div class="portfolio-info">
-                  <h3>Dead CSS Cleaner</h3>
-                  <p>A VS Code extension for identifying and cleaning unused CSS styles across your project.</p>
+                  <h3>Dead CSS Cleaner <small class="d-block"
+                      style="font-size:.68rem;font-weight:500;opacity:.75">VS Code Extension</small></h3>
+                  <p>Finds unused CSS selectors in React, Angular, Vue, Svelte, Astro and plain HTML/CSS — including
+                    nested child selectors, dynamic class bindings and per-component scope — with one-click fixes.</p>
                   <a class="glightbox preview-link" data-gallery="library-gallery"
-                    href="assets/img/lib/dead-css-cleaner.jpg"
-                    title="A VS Code extension that identifies unused CSS styles across your project and cleans them up safely."><i
+                    href="assets/img/lib/dead-css-cleaner.png"
+                    title="Dead CSS Cleaner finds unused CSS selectors in React, Angular, Vue, Svelte, Astro and plain HTML/CSS, with nested selector analysis, framework bindings and one-click fixes."><i
                       class="bi bi-zoom-in"></i></a>
-                  <a class="details-link" href="https://github.com/malikrajat/dead-css-cleaner/releases" target="_blank"
-                    title="Dead CSS Cleaner releases on GitHub"><i class="bi bi-github"></i></a>
+                  <a class="details-link"
+                    href="https://marketplace.visualstudio.com/items?itemName=RajatMalik.dead-css-cleaner" target="_blank"
+                    title="Dead CSS Cleaner on the VS Code Marketplace"><i class="bi bi-box-arrow-up-right"></i></a>
                 </div>
               </div>
             </div>
@@ -1524,17 +1582,60 @@
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-vscode">
               <div class="portfolio-content h-100">
-                <img alt="File Coverage Insight" class="img-fluid" src="assets/img/lib/file-coverage-insight.jpg">
+                <img alt="File Coverage Insight" class="img-fluid" src="assets/img/lib/file-coverage-insight.png">
                 <div class="portfolio-info">
-                  <h3>File Coverage Insight</h3>
-                  <p>A VS Code extension that generates component file coverage automatically as soon as a file is
-                    opened.</p>
+                  <h3>File Coverage Insight <small class="d-block"
+                      style="font-size:.68rem;font-weight:500;opacity:.75">VS Code Extension</small></h3>
+                  <p>Reads Jest, Vitest, Karma, c8 and LCOV reports and shows line, branch, function and statement
+                    coverage for the open file in the status bar, on hover and in the gutter.</p>
                   <a class="glightbox preview-link" data-gallery="library-gallery"
-                    href="assets/img/lib/file-coverage-insight.jpg"
-                    title="A VS Code extension that auto-generates component file coverage reports as soon as a file is opened."><i
+                    href="assets/img/lib/file-coverage-insight.png"
+                    title="File Coverage Insight maps Jest, Vitest, Karma, c8 and LCOV coverage reports onto the file you are reading, with status bar metrics, per-line hover detail and gutter highlighting."><i
                       class="bi bi-zoom-in"></i></a>
-                  <a class="details-link" href="https://github.com/malikrajat/file-coverage-insight/releases"
-                    target="_blank" title="File Coverage Insight releases on GitHub"><i class="bi bi-github"></i></a>
+                  <a class="details-link"
+                    href="https://marketplace.visualstudio.com/items?itemName=RajatMalik.file-coverage-insight"
+                    target="_blank" title="File Coverage Insight on the VS Code Marketplace"><i
+                      class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Library Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-vscode">
+              <div class="portfolio-content h-100">
+                <img alt="npmDepScript" class="img-fluid" src="assets/img/lib/npm-dep-script.png">
+                <div class="portfolio-info">
+                  <h3>npmDepScript <small class="d-block" style="font-size:.68rem;font-weight:500;opacity:.75">VS Code
+                      Extension</small></h3>
+                  <p>Runs npm, pnpm, Yarn and Bun scripts from package.json, the sidebar or a dashboard — and surfaces
+                    outdated, deprecated and vulnerable dependencies without leaving VS Code.</p>
+                  <a class="glightbox preview-link" data-gallery="library-gallery"
+                    href="assets/img/lib/npm-dep-script.png"
+                    title="npmDepScript runs npm, pnpm, Yarn and Bun scripts from package.json, the sidebar or a dashboard, and reviews outdated, deprecated and vulnerable dependencies inside VS Code."><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a class="details-link"
+                    href="https://marketplace.visualstudio.com/items?itemName=RajatMalik.npm-dep-script" target="_blank"
+                    title="npmDepScript on the VS Code Marketplace"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Library Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-vscode">
+              <div class="portfolio-content h-100">
+                <img alt="CommitWriter" class="img-fluid" src="assets/img/lib/commitwriter.png">
+                <div class="portfolio-info">
+                  <h3>CommitWriter <small class="d-block" style="font-size:.68rem;font-weight:500;opacity:.75">VS Code
+                      Extension</small></h3>
+                  <p>Generates AI commit messages from the staged Git diff with OpenAI, Claude, Gemini, DeepSeek or
+                    local models. Keys stay in the OS keychain and it never commits for you.</p>
+                  <a class="glightbox preview-link" data-gallery="library-gallery"
+                    href="assets/img/lib/commitwriter.png"
+                    title="CommitWriter turns the staged Git diff into a Conventional Commit message in VS Code, using your own cloud or local model. It writes to the Source Control input box and never commits for you."><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a class="details-link"
+                    href="https://marketplace.visualstudio.com/items?itemName=RajatMalik.CommitWriter" target="_blank"
+                    title="CommitWriter on the VS Code Marketplace"><i class="bi bi-box-arrow-up-right"></i></a>
                 </div>
               </div>
             </div>
@@ -1564,13 +1665,48 @@
                 <div class="portfolio-info">
                   <h3>JsSandbox <small class="d-block" style="font-size:.68rem;font-weight:500;opacity:.75">Desktop
                       Application</small></h3>
-                  <p>A cross-platform JavaScript playground and code execution environment for writing and running code
-                    anywhere.</p>
+                  <p>A cross-platform JavaScript playground with Node.js and browser runtimes, TypeScript, JSX and npm
+                    packages, plus an optional BYO-key AI assistant.</p>
                   <a class="glightbox preview-link" data-gallery="library-gallery" href="assets/img/lib/jsandbox.jpg"
-                    title="A cross-platform JavaScript playground and code execution environment for writing and running code anywhere."><i
+                    title="A cross-platform desktop JavaScript playground with Node.js and browser runtimes, TypeScript, JSX, npm packages and an optional bring-your-own-key AI assistant."><i
                       class="bi bi-zoom-in"></i></a>
                   <a class="details-link" href="https://github.com/malikrajat/JsSandbox/releases" target="_blank"
                     title="JsSandbox releases on GitHub"><i class="bi bi-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Library Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-desktop">
+              <div class="portfolio-content h-100">
+                <img alt="Snapleaf" class="img-fluid" src="assets/img/lib/snapleaf.webp">
+                <div class="portfolio-info">
+                  <h3>Snapleaf <small class="d-block" style="font-size:.68rem;font-weight:500;opacity:.75">Desktop
+                      Application</small></h3>
+                  <p>A local-first screenshot studio for Windows with inline markup, a full editor, pixelate redaction
+                    and a hold-to-draw laser pointer. No account, uploads or telemetry.</p>
+                  <a class="glightbox preview-link" data-gallery="library-gallery" href="assets/img/lib/snapleaf.webp"
+                    title="Snapleaf is a local-first screenshot studio for Windows 10 and 11, with inline capture, a full annotation editor, pixelate redaction and a hold-to-draw laser pointer."><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a class="details-link" href="https://github.com/malikrajat/snapleaf/releases" target="_blank"
+                    title="Snapleaf releases on GitHub"><i class="bi bi-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- End Library Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ide">
+              <div class="portfolio-content h-100">
+                <img alt="Commit Generator" class="img-fluid" src="assets/img/lib/commit-generator.png">
+                <div class="portfolio-info">
+                  <h3>Commit Generator <small class="d-block" style="font-size:.68rem;font-weight:500;opacity:.75">JetBrains Plugin</small></h3>
+                  <p>AI commit messages from the files you check in the Commit panel. Works in all JetBrains IDEs
+                    with OpenAI, Claude, Gemini, DeepSeek, Ollama and more. Keys stay in the OS keychain. Never commits.</p>
+                  <a class="glightbox preview-link" data-gallery="library-gallery" href="assets/img/lib/commit-generator.png"
+                    title="Commit Generator: AI commit messages for JetBrains IDEs."><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a class="details-link" href="https://plugins.jetbrains.com/plugin/36380-commit-generator" target="_blank"
+                    title="Commit Generator on the JetBrains Marketplace"><i class="bi bi-puzzle"></i></a>
                 </div>
               </div>
             </div>
@@ -1581,21 +1717,27 @@
 
         </div>
 
+        <div class="text-center" style="margin-top:2.4rem">
+          <a class="button button-dark" href="https://marketplace.visualstudio.com/publishers/RajatMalik"
+            rel="noopener" target="_blank">Browse the VS Code Marketplace publisher <i
+              class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+
       </div>
 
     </section><!-- /library Section -->
 
-    <!-- Live sites Section -->
+    <!-- Products Section -->
     <section class="products section" id="sites" tabindex="-1">
 
       <!-- Section Title -->
       <div class="container section-title" data-reveal="up">
-        <h2>Sites I own &amp; run</h2>
+        <h2>Products I own &amp; run</h2>
         <p>
-          This portfolio is one of six live properties I own and maintain end to end: this site, the DeepWork
-          product site, its installable web app, the DailyMilk operations dashboard, the MetaPurge privacy tool and
-          the Rents Collections rent-operations platform. Each is a separate site with its own content and its own
-          job &mdash; and every one of them is designed, built, deployed and kept running by me.
+          Ten live products I design, build, ship and maintain end to end: this portfolio, the DeepWork product site
+          and web app, DailyMilk, MetaPurge, Canvas Studio, RoleFit Analyzer, JsSandbox, Snapleaf and Rents
+          Collections. They span AI-assisted web apps, privacy tools, productivity software and desktop applications
+          &mdash; each with its own job, and each kept running by me.
         </p>
       </div><!-- End Section Title -->
 
@@ -1748,6 +1890,116 @@
 
           <div class="col-lg-6" data-reveal="up">
             <article class="product-card">
+              <figure class="product-shot">
+                <img alt="Canvas Studio home page: the headline &quot;Your words, art-directed&quot; over a dark editorial layout"
+                  height="675" loading="lazy" src="assets/img/products/canvas.jpg" width="1200">
+              </figure>
+              <div class="product-body">
+                <p class="product-kicker">AI design tool <span class="product-host">canvas.rajatmalik.dev</span></p>
+                <h3>Canvas Studio</h3>
+                <p class="product-summary">A brief-first AI art director: paste a draft, borrow a palette from a
+                  reference and turn a headline into finished editorial artwork, then keep refining it in
+                  conversation. Bring your own provider key &mdash; no account, no upload server.</p>
+                <ul class="product-tags">
+                  <li>AI</li>
+                  <li>Art direction</li>
+                  <li>BYO key</li>
+                </ul>
+                <div class="product-actions">
+                  <a aria-label="Visit Canvas Studio in a new tab" href="https://canvas.rajatmalik.dev/"
+                    rel="noopener" target="_blank">Open Canvas Studio <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- End Product -->
+
+          <div class="col-lg-6" data-reveal="up">
+            <article class="product-card">
+              <figure class="product-shot">
+                <img alt="RoleFit Analyzer home page: the headline &quot;Know your fit before you apply&quot; on a dark teal layout"
+                  height="675" loading="lazy" src="assets/img/products/rolefit.jpg" width="1200">
+              </figure>
+              <div class="product-body">
+                <p class="product-kicker">Resume intelligence <span class="product-host">checkrolefit.rajatmalik.dev</span></p>
+                <h3>RoleFit Analyzer</h3>
+                <p class="product-summary">A privacy-first resume-to-job fit analyzer: upload a resume, compare it with
+                  one real job and see matched, partial and missing evidence across five weighted dimensions. Then
+                  build a truthful, job-specific PDF with a real LaTeX studio that compiles in the browser.</p>
+                <ul class="product-tags">
+                  <li>Privacy-first</li>
+                  <li>Explainable scoring</li>
+                  <li>LaTeX &amp; PDF</li>
+                </ul>
+                <div class="product-actions">
+                  <a aria-label="Open RoleFit Analyzer in a new tab" href="https://checkrolefit.rajatmalik.dev/"
+                    rel="noopener" target="_blank">Open RoleFit Analyzer <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- End Product -->
+
+          <div class="col-lg-6" data-reveal="up">
+            <article class="product-card">
+              <figure class="product-shot">
+                <img alt="JsSandbox product site: the headline &quot;Code at the speed of thought&quot; over a blue desktop editor layout"
+                  height="675" loading="lazy" src="assets/img/products/jsandbox-site.jpg" width="1200">
+              </figure>
+              <div class="product-body">
+                <p class="product-kicker">Desktop app <span class="product-host">jsandbox.rajatmalik.dev</span></p>
+                <h3>JsSandbox</h3>
+                <p class="product-summary">A desktop JavaScript playground for Windows, macOS and Linux. TypeScript,
+                  JSX and TSX compile as you type; Node.js, the browser and npm packages share one window, with 20
+                  themes and an optional BYO-key AI assistant. Free, MIT licensed and offline.</p>
+                <ul class="product-tags">
+                  <li>Desktop</li>
+                  <li>Windows &middot; macOS &middot; Linux</li>
+                  <li>MIT</li>
+                </ul>
+                <div class="product-actions">
+                  <a aria-label="Visit the JsSandbox product site in a new tab" href="https://jsandbox.rajatmalik.dev/"
+                    rel="noopener" target="_blank">Visit jsandbox.rajatmalik.dev <i
+                      class="bi bi-arrow-up-right"></i></a>
+                  <a href="https://github.com/malikrajat/JSandbox" rel="noopener" target="_blank"><i
+                      class="bi bi-github"></i> Source</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- End Product -->
+
+          <div class="col-lg-6" data-reveal="up">
+            <article class="product-card">
+              <figure class="product-shot">
+                <img alt="Snapleaf product site: the headline &quot;Capture it. Mark it. Keep it&quot; over a dark screenshot studio layout"
+                  height="675" loading="lazy" src="assets/img/products/snapleaf-site.jpg" width="1200">
+              </figure>
+              <div class="product-body">
+                <p class="product-kicker">Desktop app <span class="product-host">snapleaf.rajatmalik.dev</span></p>
+                <h3>Snapleaf</h3>
+                <p class="product-summary">A local-first screenshot studio for Windows 10 and 11: PrtSc capture,
+                  inline markup, a full editor, pixelate redaction and a hold-to-draw laser pointer. Nothing leaves
+                  the PC &mdash; no account, uploads or telemetry.</p>
+                <ul class="product-tags">
+                  <li>Desktop</li>
+                  <li>Windows 10/11</li>
+                  <li>Local-first</li>
+                </ul>
+                <div class="product-actions">
+                  <a aria-label="Visit the Snapleaf product site in a new tab" href="https://snapleaf.rajatmalik.dev/"
+                    rel="noopener" target="_blank">Visit snapleaf.rajatmalik.dev <i
+                      class="bi bi-arrow-up-right"></i></a>
+                  <a href="https://github.com/malikrajat/snapleaf" rel="noopener" target="_blank"><i
+                      class="bi bi-github"></i> Source</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- End Product -->
+
+          <div class="col-lg-6" data-reveal="up">
+            <article class="product-card">
               <div aria-label="Rents Collections" class="product-shot product-shot-placeholder" role="img">
                 <i class="bi bi-buildings"></i>
                 <span class="product-monogram">Rents Collections</span>
@@ -1780,9 +2032,14 @@
 
         </div>
 
+        <div class="text-center" style="margin-top:2.4rem">
+          <a class="button button-dark" href="#library">Browse libraries, extensions &amp; the JetBrains plugin <i
+              class="bi bi-arrow-up"></i></a>
+        </div>
+
       </div>
 
-    </section><!-- /Live sites Section -->
+    </section><!-- /Products Section -->
 
     <!-- Portfolio Section -->
     <section class="portfolio section light-background" id="portfolio" tabindex="-1">
