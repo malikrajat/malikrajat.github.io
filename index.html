@@ -37,20 +37,12 @@
   <!-- Google Search Console verification. -->
   <meta name="google-site-verification" content="lTgQD1uJlZUR7Iqd2vCEJ54on_Gtxdhb-zX2o-NGDJQ" />
 
-  <!-- Google AdSense: site verification and ad serving.
-       The publisher ID here must match ads.txt. -->
+  <!-- Consent Mode v2 defaults set before AdSense and GTM (GTM-K533LRTH).
+       The loader injects both tags after the page has loaded and is idle; the
+       publisher ID here must match ads.txt. -->
   <meta name="google-adsense-account" content="ca-pub-4991682021863699">
   <script src="assets/js/consent-defaults.js"></script>
-  <script async crossorigin="anonymous"
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4991682021863699"></script>
-
-  <!-- Google Tag Manager (container GTM-K533LRTH). Consent Mode v2 defaults are
-       set by consent-defaults.js above, before this loads. -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K533LRTH"></script>
-  <script>
-    gtag('js', new Date());
-  </script>
-
+  <script src="assets/js/third-party-loader.js?v=1" data-adsense="ca-pub-4991682021863699"></script>
   <!-- A plain-text profile for assistants and answer engines, discoverable from
        the markup as well as from robots.txt. Not a standard link relation, so
        anything that does not know it ignores it harmlessly. -->
@@ -257,17 +249,19 @@
   <link href="feed.xml" rel="alternate" title="Rajat Malik — articles and notes" type="application/rss+xml">
   <meta content="#080b18" name="theme-color">
 
-  <!-- Fonts -->
+  <!-- Fonts: non-blocking so first paint never waits on fonts.googleapis.com. -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
   <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
+    href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Syne:wght@500;600;700;800&display=swap"
+    media="print" onload="this.media='all'" rel="stylesheet">
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet">
+  </noscript>
 
   <!-- Vendor CSS Files -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
@@ -2426,7 +2420,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/medium/000000" width="35" height="35" alt="Medium">
+              <img src="assets/img/icons/medium.svg" width="35" height="35" alt="Medium" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://medium.com/@codewithrajat/"
@@ -2438,7 +2432,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/substack/000000" width="35" height="35" alt="Substack">
+              <img src="assets/img/icons/substack.svg" width="35" height="35" alt="Substack" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://codewithrajat.substack.com/"
@@ -2450,7 +2444,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/dev.to/000000" width="35" height="35" alt="Dev.to">
+              <img src="assets/img/icons/devto.svg" width="35" height="35" alt="Dev.to" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://dev.to/codewithrajat" target="_blank">Articles
@@ -2462,7 +2456,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/hashnode/000000" width="35" height="35" alt="Hashnode">
+              <img src="assets/img/icons/hashnode.svg" width="35" height="35" alt="Hashnode" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://hashnode.com/@codeswithrajat"
@@ -2501,7 +2495,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/threads/000000" width="35" height="35" alt="Threads">
+              <img src="assets/img/icons/threads.svg" width="35" height="35" alt="Threads" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://www.threads.net/@er.rajatmalik"
@@ -2513,7 +2507,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/x/000000" width="35" height="35" alt="X">
+              <img src="assets/img/icons/x.svg" width="35" height="35" alt="X" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://twitter.com/er_rajatmalik"
@@ -2525,7 +2519,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/bluesky/000000" width="35" height="35" alt="Bluesky">
+              <img src="assets/img/icons/bluesky.svg" width="35" height="35" alt="Bluesky" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://devrajat.bsky.social/" target="_blank">Articles
@@ -2537,7 +2531,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/github/000000" width="35" height="35" alt="GitHub">
+              <img src="assets/img/icons/github.svg" width="35" height="35" alt="GitHub" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://github.com/malikrajat" target="_blank">Articles
@@ -2549,7 +2543,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/reddit/000000" width="35" height="35" alt="Reddit">
+              <img src="assets/img/icons/reddit.svg" width="35" height="35" alt="Reddit" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://www.reddit.com/user/codewithrajat/submitted/"
@@ -2561,7 +2555,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/googlechrome/000000" width="35" height="35" alt="Website">
+              <img src="assets/img/icons/googlechrome.svg" width="35" height="35" alt="Website" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="articles/">Articles On This Site</a></h3>
@@ -2573,7 +2567,7 @@
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-reveal="up">
             <div class="icon flex-shrink-0">
-              <img src="https://cdn.simpleicons.org/github/000000" width="35" height="35" alt="Portfolio">
+              <img src="assets/img/icons/github.svg" width="35" height="35" alt="Portfolio" loading="lazy" decoding="async">
             </div>
             <div>
               <h3 class="title"><a class="stretched-link" href="https://rajatmalik.dev/" target="_blank">Articles On
@@ -3253,9 +3247,6 @@
   <a aria-label="Back to top" class="scroll-top d-flex align-items-center justify-content-center" href="#"
     id="scroll-top"><i class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
@@ -3269,10 +3260,10 @@
   <!-- Main JS File -->
   <script src="assets/js/fluid-background.js?v=20260911-3"></script>
   <script src="assets/js/companies.js?v=3"></script>
-  <script src="assets/js/site.js?v=2"></script>
-  <script src="assets/js/main.js?v=20261119"></script>
+  <script src="assets/js/site.js?v=3"></script>
+  <script src="assets/js/main.js?v=20261225"></script>
   <script src="assets/js/consent.js"></script>
-  <script type="module" src="assets/js/contact/contact-form.js"></script>
+  <script type="module" src="assets/js/contact/contact-form.js?v=2"></script>
 
   <script>
     document.addEventListener('DOMContentLoaded', function () {
