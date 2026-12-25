@@ -23,9 +23,10 @@ Last updated: 2026-12-25
 - **Open source and products:** 30+ published libraries and tools, including
   Angular components, PDF tooling, a JavaScript sandbox, Chrome extensions, four
   VS Code extensions, cross-platform desktop applications and a JetBrains
-  plugin. He also designs, ships and runs live products such as DeepWork,
-  AtlasGit, Kestrel, Canvas Studio, RoleFit Analyzer, DailyMilk, MetaPurge,
-  JsSandbox, Snapleaf and Rents Collections.
+  plugin. He also designs, ships and runs 11 live products, split between
+  five installable desktop apps (DeepWork, JsSandbox, Snapleaf, AtlasGit,
+  Kestrel) and six websites and browser tools (this portfolio, DeepWork Web
+  App, DailyMilk, MetaPurge, Canvas Studio, RoleFit Analyzer).
 - **Writing:** 150+ technical articles on Medium, DEV Community, Hashnode and
   Substack, plus original in-depth articles on this site.
 - **Talks and recognition:** technical talks, and recognition at Product Jam 2025
@@ -41,8 +42,8 @@ Last updated: 2026-12-25
 - Professional experience and education
 - Companies and clients
 - Open-source libraries and developer tools, with links to npm and GitHub
-- The products he owns and runs, covering web apps, privacy tools, developer
-  tooling and desktop software, with a link to each host
+- The products he owns and runs, grouped into desktop software and websites
+  and web apps, with a link to each host and source
 - Technical talks
 - Portfolio and case studies
 - Writing and articles
@@ -90,36 +91,48 @@ editorial content. See the terms of use for the advertising disclosure.
 
 ## Selected projects
 
-- **DeepWork** - a free, local-first focus timer, task board and day planner for
-  desktop and browser: https://deepwork.rajatmalik.dev/
+- **DeepWork** - a free, local-first focus timer, task manager, goal planner and
+  offline voice studio for Windows, macOS, Linux and the browser, with tasks,
+  an Eisenhower matrix, calendar, reminders, habits, journal, deterministic
+  analytics and a local SQLite database: https://deepwork.rajatmalik.dev/
+- **DeepWork Web App** - the installable PWA build of DeepWork running in the
+  browser with localStorage and JSON backup export/import:
+  https://app.deepwork.rajatmalik.dev/
+- **JsSandbox** - a free desktop JavaScript playground for Windows, macOS and
+  Linux with Node.js, browser and hybrid runtimes, TypeScript, JSX, npm
+  packages, 20 themes and an optional bring-your-own-key AI assistant with 40+
+  providers: https://jsandbox.rajatmalik.dev/
+- **Snapleaf** - a completely private, offline screenshot, screen-recording,
+  OCR and live-annotation studio for Windows, macOS and Linux, with regional
+  capture, MP4/WebM/GIF recording, offline text extraction, full-page capture,
+  22 live presenter tools and no account, uploads or telemetry:
+  https://snapleaf.rajatmalik.dev/
 - **AtlasGit** - a free, open-source, local-first visual Git workbench for
-  Windows and Linux, with lane-map history, three-way Conflict Studio,
-  optional bring-your-own-key Atlas AI and agent worktrees:
+  Windows and Linux, with the Lane map, Conflict Studio, interactive rebase,
+  bring-your-own-key Atlas AI across 36 provider presets, Agent Tideboard
+  worktrees and Git host/tracker integrations:
   https://atlesgit.rajatmalik.dev/
 - **Kestrel** - a fast, private, offline file manager for Windows 11 and Linux
-  with seven views, Finder-style Quick Look and Columns, local-only search and
-  Nearby Transfer over LAN: https://kestrel.rajatmalik.dev/
-- **Canvas Studio** - an AI art director that turns a brief, headline or
-  reference image into finished editorial artwork, with a bring-your-own
-  provider key and no account: https://canvas.rajatmalik.dev/
-- **RoleFit Analyzer** - privacy-first resume-to-job compatibility scoring,
-  truthful optimization and a browser-based LaTeX resume studio:
+  with seven virtualized views, Finder-style Quick Look and Columns, dual pane,
+  local-only FTS5 search, read-only volume discovery and Nearby Transfer over
+  LAN: https://kestrel.rajatmalik.dev/
+- **DailyMilk** - a free, installable web app for milk delivery businesses:
+  milkmen, daily entries by quantity and shift, rates and price lists,
+  purchases, customer payments and CSV or PDF reports, with JSON export/import
+  and offline use: https://dailymilk.rajatmalik.dev/
+- **MetaPurge** - an on-device image metadata remover for JPEG, PNG, WebP, GIF,
+  TIFF, ICO, SVG and AVIF that strips GPS, camera serials, timestamps, XMP and
+  IPTC in the browser without uploads, lossless for JPEG/PNG/WebP/GIF and
+  verified after rewriting: https://metapurge.rajatmalik.dev/
+- **Canvas Studio** - a brief-first AI art director that turns a headline,
+  draft, audience and tone with references into directed editorial artwork,
+  then refines it in conversation with exports for Open Graph, square, story,
+  X and LinkedIn: https://canvas.rajatmalik.dev/
+- **RoleFit Analyzer** - a frontend-only resume-to-job fit analyzer and ATS
+  optimizer with deterministic scoring across five weighted dimensions,
+  matched/partial/missing evidence, a browser LaTeX studio with eight templates
+  and PDF compilation, and optional BYO-key AI across 12 provider types:
   https://checkrolefit.rajatmalik.dev/
-- **JsSandbox** - a cross-platform desktop JavaScript playground with Node.js
-  and browser runtimes, TypeScript, JSX, npm packages and an optional
-  bring-your-own-key AI assistant: https://jsandbox.rajatmalik.dev/
-- **Snapleaf** - a local-first Windows screenshot studio with inline markup, a
-  full editor, pixelate redaction and a hold-to-draw laser pointer:
-  https://snapleaf.rajatmalik.dev/
-- **DailyMilk** - a dairy operations dashboard for milk delivery logistics and
-  stock management, built with Angular signals:
-  https://dailymilk.rajatmalik.dev/
-- **MetaPurge** - an on-device image metadata remover that strips EXIF, GPS and
-  camera data in the browser, with no uploads and no account:
-  https://metapurge.rajatmalik.dev/
-- **Rents Collections** - a rent-operations workspace for landlords, caretakers
-  and tenants, covering properties, leases, rent schedules, payment approvals
-  and maintenance requests: https://rents.up.railway.app/
 - **Commit Generator** - a JetBrains plugin that writes AI commit messages from
   the files selected in the Commit panel, with keys in the OS keychain:
   https://plugins.jetbrains.com/plugin/36380-commit-generator
@@ -169,12 +182,11 @@ editorial content. See the terms of use for the advertising disclosure.
 - Portfolio site: https://rajatmalik.dev/
 - DeepWork product page: https://deepwork.rajatmalik.dev/
 - DeepWork web app: https://app.deepwork.rajatmalik.dev/
-- AtlasGit: https://atlesgit.rajatmalik.dev/
-- Kestrel: https://kestrel.rajatmalik.dev/
-- Canvas Studio: https://canvas.rajatmalik.dev/
-- RoleFit Analyzer: https://checkrolefit.rajatmalik.dev/
 - JsSandbox: https://jsandbox.rajatmalik.dev/
 - Snapleaf: https://snapleaf.rajatmalik.dev/
+- AtlasGit: https://atlesgit.rajatmalik.dev/
+- Kestrel: https://kestrel.rajatmalik.dev/
 - DailyMilk: https://dailymilk.rajatmalik.dev/
 - MetaPurge: https://metapurge.rajatmalik.dev/
-- Rents Collections: https://rents.up.railway.app/
+- Canvas Studio: https://canvas.rajatmalik.dev/
+- RoleFit Analyzer: https://checkrolefit.rajatmalik.dev/
