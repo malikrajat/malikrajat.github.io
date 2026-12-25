@@ -197,7 +197,36 @@ function initCaptcha(form) {
     },
   });
 
-  widget.mount();
+  let started = false;
+  let observer = null;
+  const start = () => {
+    if (started) return;
+    started = true;
+    if (observer) {
+      observer.disconnect();
+      observer = null;
+    }
+    form.removeEventListener('focusin', start);
+    form.removeEventListener('pointerdown', start);
+    widget.mount();
+  };
+
+  /* hCaptcha pulls in a large SDK plus challenge iframes. Mount it only when
+     the widget is near the viewport or the visitor starts interacting with the
+     form, never on first paint. */
+  form.addEventListener('focusin', start);
+  form.addEventListener('pointerdown', start);
+  form.addEventListener('submit', start, { capture: true, once: true });
+  if ('IntersectionObserver' in window) {
+    observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) start();
+      },
+      { rootMargin: '400px 0px' },
+    );
+    observer.observe(container);
+  }
+
   return widget;
 }
 

@@ -731,7 +731,6 @@
    * ========================================================================== */
 
   function boot() {
-    initGoatCounter();
     recordLocalVisit();
 
     wirePanel();
@@ -739,11 +738,23 @@
     var year = $('#footer-year');
     if (year) year.textContent = String(new Date().getFullYear());
 
-    /* Load totals after the page has settled so they stay off the critical path */
-    if (typeof window.requestIdleCallback === 'function') {
-      window.requestIdleCallback(loadTotals, { timeout: 2500 });
+    /* Analytics (count.js + totals) must never delay first paint or the load
+       event: schedule both once the page has loaded and the browser is idle. */
+    function loadAnalytics() {
+      initGoatCounter();
+      loadTotals();
+    }
+    function scheduleAnalytics() {
+      if (typeof window.requestIdleCallback === 'function') {
+        window.requestIdleCallback(loadAnalytics, { timeout: 2500 });
+      } else {
+        window.setTimeout(loadAnalytics, 1200);
+      }
+    }
+    if (document.readyState === 'complete') {
+      scheduleAnalytics();
     } else {
-      window.setTimeout(loadTotals, 1200);
+      window.addEventListener('load', scheduleAnalytics, { once: true });
     }
 
     if (toggleButton) {
